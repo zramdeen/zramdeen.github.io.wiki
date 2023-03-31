@@ -1,5 +1,3 @@
-# Welcome
-
 Welcome to my Documentation Example Wiki. The purpose of this repository is to demonstrate how to use the GitHub Wiki pages.
 The following text is taken from [markdown-it.github.io](https://markdown-it.github.io/)
 
